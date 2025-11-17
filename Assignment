@@ -1,0 +1,20 @@
+Java in my knowledge, basically it is a programming language to develop any kind of application for pc to smart phone.  It develops wide range of application including enterprise level.
+Main method in Java - It is the entry point in program. The main method is a signature for java language, without Main method we can't run a program. 
+package learning;
+
+public class Sample {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+System.out.println("Employee Details");
+System.out.println("Name     Department    Experience   Shift");
+System.out.println("Abi      Finance       8 yrs        9:30");
+System.out.println("Sathya   Developer     9.5 yrs      12:30");
+	}
+
+}
+Step 1 - Install eclipse via google, and provie access for it 
+Step 2 - Click file -> New -> Java project -> Create a project name (sample) -> Click next -> Click finish (we can get a new project)
+Step 3 - On left side, we can see a table, in that we can find our project name (sample) -> right click on that -> click new -> click class
+Step 4 - We get a pop, on that create a name (Always starts the file name in Caps) -> click the check box for public setting -> Click finish
+Step 5 - Now we get the program page -> now we can run a program 
